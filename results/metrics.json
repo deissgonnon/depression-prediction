@@ -1,0 +1,62 @@
+{
+  "rows": 27870,
+  "positive_rate": 0.585,
+  "models": {
+    "Logistic Regression": {
+      "cv_accuracy": 0.849,
+      "cv_f1": 0.873,
+      "cv_roc_auc": 0.921,
+      "test_accuracy": 0.849,
+      "test_f1": 0.873,
+      "test_recall": 0.884,
+      "test_roc_auc": 0.921
+    },
+    "k-NN (k=15)": {
+      "cv_accuracy": 0.836,
+      "cv_f1": 0.864,
+      "cv_roc_auc": 0.902,
+      "test_accuracy": 0.834,
+      "test_f1": 0.861,
+      "test_recall": 0.883,
+      "test_roc_auc": 0.903
+    },
+    "Random Forest": {
+      "cv_accuracy": 0.845,
+      "cv_f1": 0.87,
+      "cv_roc_auc": 0.918,
+      "test_accuracy": 0.843,
+      "test_f1": 0.868,
+      "test_recall": 0.886,
+      "test_roc_auc": 0.92
+    },
+    "Gradient Boosting": {
+      "cv_accuracy": 0.847,
+      "cv_f1": 0.871,
+      "cv_roc_auc": 0.919,
+      "test_accuracy": 0.845,
+      "test_f1": 0.869,
+      "test_recall": 0.881,
+      "test_roc_auc": 0.92
+    }
+  },
+  "original_notebook": {
+    "test_accuracy_without_scaling_test_set": 0.416,
+    "test_accuracy_with_fix": 0.837
+  },
+  "best_model_by_cv_auc": "Logistic Regression",
+  "feature_importance": {
+    "Suicidal Thoughts": 0.1108,
+    "Academic Pressure": 0.0845,
+    "Financial Stress": 0.035,
+    "Age": 0.0176,
+    "Work/Study Hours": 0.0112,
+    "Dietary Habits": 0.0105,
+    "Study Satisfaction": 0.0049,
+    "Sleep Duration": 0.002,
+    "City": 0.0006,
+    "Degree": 0.0004,
+    "Family History of Mental Illness": 0.0004,
+    "CGPA": 0.0002,
+    "Gender": -0.0
+  }
+}
